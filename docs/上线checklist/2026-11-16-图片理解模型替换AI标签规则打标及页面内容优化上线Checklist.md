@@ -71,6 +71,12 @@ ALTER TABLE `material_category_tag_relation`
 
 ## 2. Apollo 配置
 
+
+
+注意：模型要申请白名单
+
+
+
 **Namespace：** `llm.yml`、`prompt.properties`。具体测试/生产 Apollo AppId、Cluster 和生产现值待确认。
 
 | Key | 中文说明 | 变更类型 | 默认值 | 生产环境配置值 |
